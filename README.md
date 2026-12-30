@@ -7,8 +7,7 @@ Designed, deployed, and configured an end-to-end Security Information and Event 
 
 Lab Architecture
 
-Show Code
-Download diagram SVG
+![FIM Events](fim-events.png)
 
 Core Components & Specifications
 
