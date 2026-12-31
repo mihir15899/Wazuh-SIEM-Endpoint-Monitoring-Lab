@@ -6,6 +6,7 @@
 Designed, deployed, and configured an end-to-end Security Information and Event Management (SIEM) and Extended Detection and Response (XDR) home lab using Wazuh 4.12, Ubuntu Server 24.04.5 LTS, and a Windows 11 Pro endpoint. The lab simulates a production SOC monitoring environment capable of ingesting Windows Security Event Logs, performing real-time File Integrity Monitoring (FIM), and mapping endpoint telemetry to detection rules.
 
 **Lab Architecture**
+
 ![Lab Architecture](Lab-Architecture.svg)
 
 **Core Components & Specifications**
@@ -41,8 +42,9 @@ Designed, deployed, and configured an end-to-end Security Information and Event 
 
 **4. Real-Time File Integrity Monitoring (FIM) & Alert Validation**
 
-• Modified the Windows agent configuration (C:\Program Files (x86)\ossec-agent\ossec.conf) under the <syscheck> module to enable real-time monitoring (realtime="yes") on target directories (C:\Users\Admin\test).
+• Modified the Windows agent configuration (C:\Program Files (x86)\ossec-agent\ossec.conf) under the `<syscheck>` module to enable real-time monitoring (realtime="yes") on target directories (C:\Users\Admin\test).
 • Simulated unauthorized file creation, modification, and deletion events to validate end-to-end alerting across Rule IDs 554 (File Added), 550 (Integrity Checksum Changed), and 553 (File Deleted).
+
 ![FIM Events](fim-events.png)
 
 **Troubleshooting & Engineering Challenges Resolved**
