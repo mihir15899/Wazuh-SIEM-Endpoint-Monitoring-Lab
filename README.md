@@ -19,9 +19,13 @@ Designed, deployed, and configured an end-to-end Security Information and Event 
 
 **1. Infrastructure Provisioning & Network Configuration**
 
+![VM](vm.png)
+
 • Deployed an Ubuntu Server 24.04.5 LTS virtual machine on Oracle VirtualBox with Bridged Networking to allow direct Layer-2 communication between the Windows host and the Linux SIEM server.
 • Configured SSH key/password access over Windows Terminal for remote administration and log inspection.
 • Synchronized system timezones (America/Toronto) across the Linux SIEM server and Windows endpoint to ensure accurate chronological log correlation.
+
+![ssh](ssh-login-from-host.png)
 
 **2. Wazuh SIEM Stack Deployment**
 
@@ -29,6 +33,8 @@ Designed, deployed, and configured an end-to-end Security Information and Event 
 • Verified TLS certificate generation, indexer cluster initialization, and HTTPS dashboard access on port 443.
 
 **3. Endpoint Agent Enrollment & Authentication**
+
+![Manager](Wazuh-agent-manager.png)
 
 • Provisioned and registered the Windows 11 endpoint (WindowsHost) on the Wazuh Manager via /var/ossec/bin/manage_agents.
 • Extracted the unique AES authentication key and configured the Windows Wazuh Agent service to establish encrypted telemetry transport over TCP port 1514.
