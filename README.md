@@ -38,7 +38,7 @@ Key Implementation Phases
 
 • Modified the Windows agent configuration (C:\Program Files (x86)\ossec-agent\ossec.conf) under the <syscheck> module to enable real-time monitoring (realtime="yes") on target directories (C:\Users\Admin\test).
 • Simulated unauthorized file creation, modification, and deletion events to validate end-to-end alerting across Rule IDs 554 (File Added), 550 (Integrity Checksum Changed), and 553 (File Deleted).
-
+![FIM Events](fim-events.png)
 Troubleshooting & Engineering Challenges Resolved
 
 Real-world deployment required diagnosing and resolving several infrastructure and service-level bottlenecks:
